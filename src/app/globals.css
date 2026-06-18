@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-gold-50: #fefcf7;
+  --color-gold-100: #f4e7c5;
+  --color-gold-200: #ebdca4;
+  --color-gold-300: #dec46d;
+  --color-gold-400: #d1ab36;
+  --color-gold-500: #c9a646;
+  --color-gold-600: #aa8632;
+  --color-gold-700: #886526;
+  --color-gold-800: #66491d;
+  --color-gold-900: #443015;
+
+  --color-gold: #c9a646;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  --font-sans: var(--font-plus-jakarta-sans), var(--font-geist-sans), "Inter", sans-serif;
+  --font-serif: var(--font-cormorant-garamond), "Georgia", serif;
+}
+
+:root {
+  --background: #F7F7F9;
+  --foreground: #1A1A1A;
+  --card: #FFFFFF;
+  --card-foreground: #1A1A1A;
+  --popover: #FFFFFF;
+  --popover-foreground: #1A1A1A;
+  --primary: #C9A646;
+  --primary-foreground: #FFFFFF;
+  --secondary: #F4E7C5;
+  --secondary-foreground: #0B0B0B;
+  --muted: #6B7280;
+  --muted-foreground: #9CA3AF;
+  --accent: #F4E7C5;
+  --accent-foreground: #C9A646;
+  --border: #ECECEC;
+  --input: #ECECEC;
+  --ring: #C9A646;
+  --radius: 1.25rem;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.shadow-premium {
+  box-shadow: 0 12px 30px -10px rgba(0, 0, 0, 0.04), 0 4px 12px rgba(0, 0, 0, 0.01);
+}
+
+/* Base Headings Selectors for Plus Jakarta Sans Typography System */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-plus-jakarta-sans), var(--font-geist-sans), "Plus Jakarta Sans", sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+
+h1 {
+  font-size: 48px;
+  line-height: 1.15;
+}
+
+h2 {
+  font-size: 32px;
+  line-height: 1.25;
+}
+
+h3 {
+  font-size: 24px;
+  line-height: 1.35;
+}
+
