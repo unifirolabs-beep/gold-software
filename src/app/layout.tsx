@@ -3,6 +3,7 @@
 import * as React from "react"
 import { useStore } from "@/lib/store"
 import { Plus_Jakarta_Sans, Cormorant_Garamond } from "next/font/google"
+import { ToastProvider } from "@/components/Toast"
 import "./globals.css"
 
 const plusJakartaSans = Plus_Jakarta_Sans({
@@ -31,8 +32,11 @@ export default function RootLayout({
   return (
     <html lang="en" className={`h-full antialiased select-none ${plusJakartaSans.variable} ${cormorantGaramond.variable}`}>
       <body className="min-h-screen bg-[#fcfcfd] text-[#111111] transition-colors select-none antialiased">
-        {children}
+        <ToastProvider>
+          {children}
+        </ToastProvider>
       </body>
     </html>
   )
 }
+
